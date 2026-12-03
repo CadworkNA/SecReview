@@ -9,7 +9,7 @@
   <ItemGroup Label="App">
     <!-- The two versions must move together. -->
     <PackageVersion Include="Microsoft.WindowsAppSDK.Runtime" Version="[2.6.5]" />
-    <PackageVersion Include="Microsoft.WindowsAppSDK.WinUI" Version="[2.6.5]" />
+    <PackageVersion Include="Microsoft.WindowsAppSDK.WinUI" Version="[2.7.0]" />
   </ItemGroup>
 
   <ItemGroup Label="Error reporting (third party, approved by the maintainer)">
