@@ -8,7 +8,7 @@
        scripts/allowed-packages.txt; a third-party package needs the maintainer's approval. -->
   <ItemGroup Label="App">
     <!-- The two versions must move together. -->
-    <PackageVersion Include="Microsoft.WindowsAppSDK.Runtime" Version="[2.6.5]" />
+    <PackageVersion Include="Microsoft.WindowsAppSDK.Runtime" Version="[2.7.0]" />
     <PackageVersion Include="Microsoft.WindowsAppSDK.WinUI" Version="[2.6.5]" />
   </ItemGroup>
 
