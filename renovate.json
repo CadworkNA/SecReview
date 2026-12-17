@@ -1,0 +1,34 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["local>CadworkNA/renovate-config"],
+  "semanticCommits": "enabled",
+  "labels": ["dependencies"],
+  "packageRules": [
+    {
+      "description": "The title prefix CONTRIBUTING.md gives for a dependency update.",
+      "matchPackageNames": ["*"],
+      "semanticCommitType": "build",
+      "semanticCommitScope": "deps"
+    },
+    {
+      "description": "The cooldown of BUILDING.md: a package 7 days, its minor 14 and its major 30, an action 14.",
+      "matchManagers": ["nuget"],
+      "matchUpdateTypes": ["minor"],
+      "minimumReleaseAge": "14 days"
+    },
+    {
+      "matchManagers": ["nuget"],
+      "matchUpdateTypes": ["major"],
+      "minimumReleaseAge": "30 days"
+    },
+    {
+      "matchManagers": ["github-actions"],
+      "minimumReleaseAge": "14 days"
+    },
+    {
+      "description": "A new SDK is moved to by hand, with the lock files it changes (BUILDING.md).",
+      "matchPackageNames": ["dotnet-sdk"],
+      "enabled": false
+    }
+  ]
+}
