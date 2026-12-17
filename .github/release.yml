@@ -1,5 +1,5 @@
 # Generated release notes list the merged pull request titles, which carry a conventional prefix
-# (feat:, fix:, ...). Dependency updates are grouped apart through the label Dependabot applies.
+# (feat:, fix:, ...). Dependency updates are grouped apart through the label Renovate applies.
 changelog:
   exclude:
     labels:

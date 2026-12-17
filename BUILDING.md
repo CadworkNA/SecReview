@@ -404,7 +404,7 @@ The build is strict about what it downloads:
 - **Allow-list.** `scripts/check-lockfiles.ps1` fails the build if a lock file names a package
   that is not in `scripts/allowed-packages.txt`.
 - **Cooldown.** Take a new package version only once it is at least 7 days old (GitHub Actions:
-  14 days). Dependabot is configured the same way.
+  14 days). Renovate is configured the same way (`renovate.json`).
 
 To add or update a package: change `Directory.Packages.props`, run `.\build.ps1` (not `-Locked`)
 so the lock files update, add any new id to `allowed-packages.txt`, and commit all of it together.
@@ -414,7 +414,7 @@ Tools used by workflows only (the SBOM tool) are pinned in `.config\dotnet-tools
 from nuget.org under the same rules.
 
 To move to a new SDK: change `global.json`, rebuild so the lock files update, commit together.
-Dependabot does not propose SDK updates for that reason.
+Renovate does not propose SDK updates for that reason.
 
 The two Windows App SDK packages (`Microsoft.WindowsAppSDK.WinUI`, `.Runtime`) must always have
 the same version. After changing them, the files that ship change too: run
